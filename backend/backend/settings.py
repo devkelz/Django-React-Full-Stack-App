@@ -66,7 +66,7 @@ else:
         ]
     else:
         CORS_ALLOWED_ORIGINS = [
-            "https://alluring-elegance-production-6abd.up.railway.app",
+            "https://gracious-courage-production-3669.up.railway.app",
         ]
 
 REST_FRAMEWORK = {
